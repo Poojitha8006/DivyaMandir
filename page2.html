@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DivyaMandir – Temples Slider</title>
+
+<style>
+body{
+  margin:0;
+  background:#fff3e0;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  overflow:hidden;               /* 🔴 IMPORTANT FIX */
+}
+
+.slider-container{
+  position:relative;
+  width:95%;
+  max-width:1200px;
+}
+
+.enter-btn{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  padding:14px 28px;
+  font-size:18px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  background:#fff;
+  box-shadow:0 6px 16px rgba(0,0,0,0.35);
+  z-index:10;                    /* 🔴 IMPORTANT FIX */
+}
+
+.enter-btn:hover{
+  background:#f2f2f2;
+}
+
+.slider-frame{
+  height:380px;
+  overflow:hidden;
+  border-radius:22px;
+  box-shadow:0 8px 22px rgba(0,0,0,0.25);
+  background:#fff;
+}
+
+.slider-track{
+  display:flex;
+  width:max-content;
+  animation: scroll 50s linear infinite;
+}
+
+.slider-track img{
+  width:320px;
+  height:380px;
+  object-fit:cover;
+  flex-shrink:0;                /* 🔴 IMPORTANT FIX */
+}
+
+/* smooth infinite scroll */
+@keyframes scroll{
+  0%{ transform: translateX(0); }
+  100%{ transform: translateX(-50%); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="slider-container">
+
+  <button class="enter-btn" onclick="goWebsite()">Enter Website</button>
+
+  <div class="slider-frame">
+    <div class="slider-track">
+
+      <!-- ===== ORIGINAL 21 IMAGES ===== -->
+      <img src="images/annavaram.jpg" alt="Annavaram">
+      <img src="images/badrinath.jpg" alt="Badrinath">
+      <img src="images/chidambaram.jpg" alt="Chidambaram">
+      <img src="images/dwarkadhish.jpg" alt="Dwarkadhish">
+      <img src="images/guruvayur.jpg" alt="Guruvayur">
+      <img src="images/jagannath.jpg" alt="Jagannath">
+      <img src="images/kanaka-durga.jpg" alt="Kanaka Durga">
+      <img src="images/kashi-vishwanath.jpg" alt="Kashi Vishwanath">
+      <img src="images/kedarnath.jpg" alt="Kedarnath">
+      <img src="images/mahakaleshwar.jpg" alt="Mahakaleshwar">
+      <img src="images/meenakshi.jpg" alt="Meenakshi">
+      <img src="images/ramanathaswamy.jpg" alt="Ramanathaswamy">
+      <img src="images/sabarimala.jpg" alt="Sabarimala">
+      <img src="images/simhachalam.jpg" alt="Simhachalam">
+      <img src="images/somnath.jpg" alt="Somnath">
+      <img src="images/sripuram.jpg" alt="Sripuram">
+      <img src="images/srisailam.jpg" alt="Srisailam">
+      <img src="images/tiruchendur.jpg" alt="Tiruchendur">
+      <img src="images/tirupati-balaji.jpg" alt="Tirupati Balaji">
+      <img src="images/udupi-krishna.jpg" alt="Udupi Krishna">
+      <img src="images/vaishno-devi.jpg" alt="Vaishno Devi">
+
+      <!-- ===== DUPLICATE SAME 21 IMAGES (FOR SMOOTH LOOP) ===== -->
+      <img src="images/annavaram.jpg" alt="Annavaram">
+      <img src="images/badrinath.jpg" alt="Badrinath">
+      <img src="images/chidambaram.jpg" alt="Chidambaram">
+      <img src="images/dwarkadhish.jpg" alt="Dwarkadhish">
+      <img src="images/guruvayur.jpg" alt="Guruvayur">
+      <img src="images/jagannath.jpg" alt="Jagannath">
+      <img src="images/kanaka-durga.jpg" alt="Kanaka Durga">
+      <img src="images/kashi-vishwanath.jpg" alt="Kashi Vishwanath">
+      <img src="images/kedarnath.jpg" alt="Kedarnath">
+      <img src="images/mahakaleshwar.jpg" alt="Mahakaleshwar">
+      <img src="images/meenakshi.jpg" alt="Meenakshi">
+      <img src="images/ramanathaswamy.jpg" alt="Ramanathaswamy">
+      <img src="images/sabarimala.jpg" alt="Sabarimala">
+      <img src="images/simhachalam.jpg" alt="Simhachalam">
+      <img src="images/somnath.jpg" alt="Somnath">
+      <img src="images/sripuram.jpg" alt="Sripuram">
+      <img src="images/srisailam.jpg" alt="Srisailam">
+      <img src="images/tiruchendur.jpg" alt="Tiruchendur">
+      <img src="images/tirupati-balaji.jpg" alt="Tirupati Balaji">
+      <img src="images/udupi-krishna.jpg" alt="Udupi Krishna">
+      <img src="images/vaishno-devi.jpg" alt="Vaishno Devi">
+
+    </div>
+  </div>
+</div>
+
+<script>
+function goWebsite(){
+  window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>
+
+
