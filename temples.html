@@ -1,199 +1,586 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DivyaMandir</title>
+
+<title>22 Famous Temples in India | DivyaMandir</title>
+
+<meta name="description"
+content="Explore 22 famous temples across India with DivyaMandir. Discover temple history, locations, travel information, darshan timings, dress codes and Google Maps directions.">
+
+<meta name="author" content="DivyaMandir">
+<meta name="robots" content="index, follow">
+
+<link rel="canonical"
+href="https://poojitha8006.github.io/DivyaMandir/temples.html">
+
+<meta property="og:title" content="22 Famous Temples in India | DivyaMandir">
+<meta property="og:description"
+content="Explore famous Indian temples, their history, locations and travel information.">
+<meta property="og:url"
+content="https://poojitha8006.github.io/DivyaMandir/temples.html">
+<meta property="og:type" content="website">
 
 <style>
-body{
-  margin:0;
-  font-family:Arial, sans-serif;
-  background:#fff3e0;
+
+* {
+  box-sizing: border-box;
 }
 
-header{
-  background:#ff9800;
-  color:#fff;
-  padding:25px;
-  text-align:center;
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff3e0;
+  color: #333;
 }
 
-.top-row{
-  display:flex;
-  gap:20px;
-  padding:20px;
+header {
+  background: #ff9800;
+  color: white;
+  padding: 25px 15px;
+  text-align: center;
 }
 
-.search-box{
-  flex:1;
+header h1 {
+  margin: 0;
+  font-size: 32px;
 }
 
-.search-box input{
-  width:100%;
-  padding:14px;
-  font-size:16px;
-  border-radius:25px;
-  border:2px solid #ff9800;
-  box-sizing:border-box;
+header p {
+  margin-bottom: 0;
+  font-size: 17px;
 }
 
-.map-box{
-  flex:1;
-  height:260px;
-  border-radius:14px;
-  overflow:hidden;
-  box-shadow:0 4px 12px rgba(0,0,0,0.2);
+/* INTRODUCTION */
+
+.intro {
+  padding: 20px 30px;
+  text-align: center;
+  line-height: 1.7;
 }
 
-.map-box iframe{
-  width:100%;
-  height:100%;
-  border:0;
+.intro h2 {
+  color: #e68900;
+}
+
+/* SEARCH AND MAP */
+
+.top-row {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.search-box {
+  flex: 1;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 25px;
+  border: 2px solid #ff9800;
+  outline: none;
+}
+
+.map-box {
+  flex: 1;
+  height: 260px;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.map-box iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
 }
 
 /* TEMPLE GRID */
-#templesGrid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
-  gap:25px;
-  padding:30px;
+
+.section-title {
+  text-align: center;
+  color: #e68900;
+  padding-top: 15px;
 }
 
-.temple-card{
-  background:#fff;
-  border-radius:20px;
-  padding:25px;
-  box-shadow:0 6px 18px rgba(0,0,0,0.15);
+#templesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 30px;
 }
 
-.temple-img{
-  width:120px;
-  height:150px;
-  object-fit:cover;
-  border-radius:14px;
-  display:block;
-  margin:0 auto 15px;
+.temple-card {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
 }
 
-.temple-card h2{
-  color:#ff9800;
-  text-align:center;
+.temple-card:hover {
+  transform: translateY(-5px);
 }
 
-.temple-card p{
-  font-size:15px;
-  margin:6px 0;
+.temple-img {
+  width: 120px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 14px;
+  display: block;
+  margin: 0 auto 15px;
 }
 
-.temple-card button{
-  margin-top:12px;
-  padding:8px 14px;
-  background:#ff9800;
-  color:#fff;
-  border:none;
-  border-radius:6px;
-  cursor:pointer;
+.temple-card h2 {
+  color: #ff9800;
+  text-align: center;
 }
 
-.temple-card button:hover{
-  background:#e68900;
+.temple-card p {
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 7px 0;
+  overflow-wrap: anywhere;
 }
 
-@media(max-width:900px){
-  .top-row{
-    flex-direction:column;
+.temple-card button {
+  margin-top: 12px;
+  margin-right: 5px;
+  padding: 9px 14px;
+  background: #ff9800;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.temple-card button:hover {
+  background: #e68900;
+}
+
+.no-results {
+  display: none;
+  text-align: center;
+  padding: 30px;
+  color: #b45f00;
+  font-size: 18px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #ff9800;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+footer p {
+  margin: 5px;
+}
+
+/* MOBILE */
+
+@media(max-width: 900px) {
+  .top-row {
+    flex-direction: column;
+  }
+
+  header h1 {
+    font-size: 25px;
+  }
+
+  #templesGrid {
+    padding: 15px;
+    grid-template-columns: 1fr;
   }
 }
+
 </style>
 </head>
 
 <body>
 
 <header>
-  <h1>🛕 DivyaMandir</h1>
-  <p>Main Temples of India</p>
+  <h1>🛕 DivyaMandir – Famous Temples of India</h1>
+  <p>Explore India's Sacred Temples, History and Spiritual Heritage</p>
 </header>
+
+<section class="intro">
+
+  <h2>Explore 22 Famous Temples Across India</h2>
+
+  <p>
+    Welcome to DivyaMandir, your guide to India's famous temples.
+    Explore sacred places such as Tirupati Balaji, Kashi Vishwanath,
+    Kedarnath, Badrinath, Meenakshi Amman and Ayodhya Ram Mandir.
+    Discover temple history, locations, travel details, darshan timings
+    and directions to help plan your spiritual journey.
+  </p>
+
+</section>
 
 <div class="top-row">
 
   <div class="search-box">
     <input
+      type="text"
       id="searchInput"
-      placeholder="Search temple..."
+      placeholder="Search temple by name or location..."
       onkeyup="searchTemple()">
   </div>
 
   <div class="map-box">
     <iframe
       id="mapFrame"
-      src="https://www.google.com/maps?q=India&output=embed">
+      title="Google Maps showing India"
+      src="https://www.google.com/maps?q=India&output=embed"
+      loading="lazy">
     </iframe>
   </div>
 
 </div>
 
+<h2 class="section-title">Famous Temples of India</h2>
+
 <div id="templesGrid"></div>
+
+<p id="noResults" class="no-results">
+  No temples found. Please try another search.
+</p>
+
+<p style="text-align:center; padding:15px;">
+  Note: Temple timings, darshan facilities and ticket prices may change.
+  Please verify details with the official temple website before visiting.
+</p>
+
+<footer>
+  <p>🛕 DivyaMandir</p>
+  <p>Discover the Divine Temples of India</p>
+  <p>© 2026 DivyaMandir. All Rights Reserved.</p>
+</footer>
 
 <script>
 
-function showMap(place){
+/* GOOGLE MAP */
+
+function showMap(place) {
   document.getElementById("mapFrame").src =
-  "https://www.google.com/maps?q=" +
-  encodeURIComponent(place) +
-  "&z=17&output=embed";
+    "https://www.google.com/maps?q=" +
+    encodeURIComponent(place) +
+    "&z=17&output=embed";
 }
 
-/* ALL TEMPLES */
+/* ALL 22 TEMPLES */
 
 const temples = [
 
-{name:"Tirupati Balaji",place:"Andhra Pradesh",started:"300 AD",history:"Lord Venkateswara temple.",travel:"Tirupati rail & airport",timings:"3:00 AM - 11:30 PM",dress:"Men: Dhoti | Women: Saree",darshan:"Free/₹300 / ₹500 / ₹1000",map:"Tirupati Balaji Temple Tirumala",img:"tirupati-balaji.jpg"},
+{
+name:"Tirupati Balaji",
+place:"Andhra Pradesh",
+started:"Ancient",
+history:"One of India's most visited temples, dedicated to Lord Venkateswara.",
+travel:"Tirupati railway station and airport",
+timings:"Check official temple schedule",
+dress:"Traditional and modest clothing",
+darshan:"Free and paid darshan options",
+map:"Tirupati Balaji Temple Tirumala",
+img:"tirupati-balaji.jpg"
+},
 
-{name:"Kanaka Durga",place:"Vijayawada",started:"8th Century",history:"Durga on Indrakeeladri hill.",travel:"Vijayawada rail & airport",timings:"4:00 AM - 10:00 PM",dress:"Traditional dress",darshan:"Free / ₹100",map:"Kanaka Durga Temple Vijayawada",img:"kanaka-durga.jpg"},
+{
+name:"Kanaka Durga",
+place:"Vijayawada, Andhra Pradesh",
+started:"Ancient",
+history:"Famous temple dedicated to Goddess Kanaka Durga on Indrakeeladri Hill.",
+travel:"Vijayawada railway station and airport",
+timings:"Check official temple schedule",
+dress:"Traditional clothing",
+darshan:"Free and paid darshan options",
+map:"Kanaka Durga Temple Vijayawada",
+img:"kanaka-durga.jpg"
+},
 
-{name:"Srisailam",place:"Andhra Pradesh",started:"2nd Century",history:"Jyotirlinga of Shiva.",travel:"Road from Markapur",timings:"4:30 AM - 10:00 PM",dress:"Traditional wear",darshan:"Free / ₹300",map:"Srisailam Mallikarjuna Temple",img:"srisailam.jpg"},
+{
+name:"Srisailam",
+place:"Andhra Pradesh",
+started:"Ancient",
+history:"Famous Mallikarjuna Jyotirlinga and one of the important Shakti Peethas.",
+travel:"Road from Markapur and other nearby towns",
+timings:"Check official temple schedule",
+dress:"Traditional clothing",
+darshan:"Free and paid darshan options",
+map:"Srisailam Mallikarjuna Temple",
+img:"srisailam.jpg"
+},
 
-{name:"Simhachalam",place:"Visakhapatnam",started:"11th Century",history:"Narasimha avatar temple.",travel:"Vizag rail & airport",timings:"7:00 AM - 4:00 PM",dress:"Traditional only",darshan:"Free",map:"Simhachalam Temple",img:"simhachalam.jpg"},
+{
+name:"Simhachalam",
+place:"Visakhapatnam, Andhra Pradesh",
+started:"Medieval period",
+history:"Famous temple dedicated to Lord Varaha Lakshmi Narasimha.",
+travel:"Visakhapatnam railway station and airport",
+timings:"Check official temple schedule",
+dress:"Traditional clothing",
+darshan:"Check temple ticket counter",
+map:"Simhachalam Temple",
+img:"simhachalam.jpg"
+},
 
-{name:"Meenakshi",place:"Madurai",started:"6th Century",history:"Dravidian architecture.",travel:"Madurai rail & airport",timings:"5:00 AM - 10:00 PM",dress:"Modest wear",darshan:"Free / ₹100",map:"Meenakshi Amman Temple",img:"meenakshi.jpg"},
+{
+name:"Meenakshi",
+place:"Madurai, Tamil Nadu",
+started:"Ancient",
+history:"Famous for Goddess Meenakshi, Lord Sundareswarar and Dravidian architecture.",
+travel:"Madurai railway station and airport",
+timings:"Check official temple schedule",
+dress:"Modest clothing",
+darshan:"Free and paid options may be available",
+map:"Meenakshi Amman Temple",
+img:"meenakshi.jpg"
+},
 
-{name:"Ramanathaswamy",place:"Rameswaram",started:"12th Century",history:"Char Dham temple.",travel:"Rameswaram rail",timings:"5:00 AM - 9:00 PM",dress:"Traditional compulsory",darshan:"₹50 / ₹100",map:"Ramanathaswamy Temple",img:"ramanathaswamy.jpg"},
+{
+name:"Ramanathaswamy",
+place:"Rameswaram, Tamil Nadu",
+started:"Ancient",
+history:"Important Shiva temple and one of the Char Dham pilgrimage destinations.",
+travel:"Rameswaram railway station",
+timings:"Check official temple schedule",
+dress:"Traditional clothing",
+darshan:"Check official temple information",
+map:"Ramanathaswamy Temple",
+img:"ramanathaswamy.jpg"
+},
 
-{name:"Kashi Vishwanath",place:"Varanasi",started:"8th Century BC",history:"Ancient Jyotirlinga.",travel:"Varanasi rail & airport",timings:"3:00 AM - 11:00 PM",dress:"Decent wear",darshan:"Free / ₹300",map:"Kashi Vishwanath Temple",img:"kashi-vishwanath.jpg"},
+{
+name:"Kashi Vishwanath",
+place:"Varanasi, Uttar Pradesh",
+started:"Ancient",
+history:"One of the twelve Jyotirlingas dedicated to Lord Shiva.",
+travel:"Varanasi railway station and airport",
+timings:"Check official temple schedule",
+dress:"Modest clothing",
+darshan:"Free and paid options may be available",
+map:"Kashi Vishwanath Temple",
+img:"kashi-vishwanath.jpg"
+},
 
-{name:"Somnath",place:"Gujarat",started:"Ancient",history:"First Jyotirlinga.",travel:"Veraval rail",timings:"6:00 AM - 9:30 PM",dress:"Traditional",darshan:"Free",map:"Somnath Temple",img:"somnath.jpg"},
+{
+name:"Somnath",
+place:"Gujarat",
+started:"Ancient",
+history:"One of the twelve Jyotirlingas of Lord Shiva, located near the Arabian Sea.",
+travel:"Veraval railway station",
+timings:"Check official temple schedule",
+dress:"Modest clothing",
+darshan:"Free",
+map:"Somnath Temple",
+img:"somnath.jpg"
+},
 
-{name:"Dwarkadhish",place:"Dwarka",started:"2500 BC",history:"Krishna temple.",travel:"Dwarka rail",timings:"6:30 AM - 9:30 PM",dress:"Traditional",darshan:"Free",map:"Dwarkadhish Temple",img:"dwarkadhish.jpg"},
+{
+name:"Dwarkadhish",
+place:"Dwarka, Gujarat",
+started:"Ancient",
+history:"Famous Krishna temple associated with the ancient city of Dwarka.",
+travel:"Dwarka railway station",
+timings:"Check official temple schedule",
+dress:"Traditional clothing",
+darshan:"Free",
+map:"Dwarkadhish Temple",
+img:"dwarkadhish.jpg"
+},
 
-{name:"Jagannath",place:"Puri",started:"12th Century",history:"Rath Yatra festival.",travel:"Puri rail",timings:"5:00 AM - 11:00 PM",dress:"Traditional",darshan:"Free / ₹50",map:"Jagannath Temple Puri",img:"jagannath.jpg"},
+{
+name:"Jagannath",
+place:"Puri, Odisha",
+started:"12th Century",
+history:"Famous Lord Jagannath temple known worldwide for the Rath Yatra festival.",
+travel:"Puri railway station",
+timings:"Check official temple schedule",
+dress:"Modest clothing",
+darshan:"Check temple rules",
+map:"Jagannath Temple Puri",
+img:"jagannath.jpg"
+},
 
-{name:"Vaishno Devi",place:"Jammu",started:"Ancient",history:"Goddess cave shrine.",travel:"Katra rail + trek",timings:"24 Hours",dress:"Comfortable wear",darshan:"Free",map:"Vaishno Devi Temple Katra",img:"vaishno-devi.jpg"},
+{
+name:"Vaishno Devi",
+place:"Katra, Jammu and Kashmir",
+started:"Ancient",
+history:"Sacred cave shrine dedicated to Mata Vaishno Devi.",
+travel:"Katra railway station followed by a trek",
+timings:"Subject to pilgrimage arrangements",
+dress:"Comfortable clothing",
+darshan:"Free registration required",
+map:"Vaishno Devi Temple Katra",
+img:"vaishno-devi.jpg"
+},
 
-{name:"Kedarnath",place:"Uttarakhand",started:"8th Century",history:"Himalayan Jyotirlinga.",travel:"Gaurikund trek",timings:"4:00 AM - 9:00 PM",dress:"Warm wear",darshan:"Free",map:"Kedarnath Temple",img:"kedarnath.jpg"},
+{
+name:"Kedarnath",
+place:"Uttarakhand",
+started:"Ancient",
+history:"Himalayan Jyotirlinga dedicated to Lord Shiva.",
+travel:"Gaurikund trek; seasonal access",
+timings:"Seasonal; check official announcements",
+dress:"Warm clothing",
+darshan:"Check official temple information",
+map:"Kedarnath Temple",
+img:"kedarnath.jpg"
+},
 
-{name:"Badrinath",place:"Uttarakhand",started:"9th Century",history:"Char Dham shrine.",travel:"Road from Rishikesh",timings:"4:30 AM - 9:00 PM",dress:"Traditional",darshan:"Free / ₹300",map:"Badrinath Temple",img:"badrinath.jpg"},
+{
+name:"Badrinath",
+place:"Uttarakhand",
+started:"Ancient",
+history:"Important Char Dham shrine dedicated to Lord Vishnu.",
+travel:"Road from Rishikesh and nearby towns",
+timings:"Seasonal; check official announcements",
+dress:"Warm and modest clothing",
+darshan:"Check official temple information",
+map:"Badrinath Temple",
+img:"badrinath.jpg"
+},
 
-{name:"Sabarimala",place:"Kerala",started:"Ancient",history:"Lord Ayyappa temple.",travel:"Pamba trek",timings:"4:00 AM - 11:00 PM",dress:"Black/Blue dress",darshan:"Free / ₹150",map:"Sabarimala Temple",img:"sabarimala.jpg"},
+{
+name:"Sabarimala",
+place:"Kerala",
+started:"Ancient",
+history:"Famous Lord Ayyappa pilgrimage shrine in the Western Ghats.",
+travel:"Pamba followed by a trek",
+timings:"Seasonal pilgrimage schedule",
+dress:"Follow official pilgrimage dress guidelines",
+darshan:"Registration and ticket rules apply",
+map:"Sabarimala Temple",
+img:"sabarimala.jpg"
+},
 
-{name:"Mahakaleshwar",place:"Ujjain",started:"Ancient",history:"Bhasma Aarti temple.",travel:"Ujjain rail",timings:"3:00 AM - 11:00 PM",dress:"Traditional",darshan:"Free / ₹250",map:"Mahakaleshwar Temple",img:"mahakaleshwar.jpg"},
+{
+name:"Mahakaleshwar",
+place:"Ujjain, Madhya Pradesh",
+started:"Ancient",
+history:"One of the twelve Jyotirlingas, famous for its Bhasma Aarti.",
+travel:"Ujjain railway station",
+timings:"Check official temple schedule",
+dress:"Traditional clothing",
+darshan:"Free and paid options may be available",
+map:"Mahakaleshwar Temple",
+img:"mahakaleshwar.jpg"
+},
 
-{name:"Chidambaram",place:"Tamil Nadu",started:"10th Century",history:"Nataraja temple.",travel:"Chidambaram rail",timings:"6:00 AM - 10:00 PM",dress:"Traditional",darshan:"Free",map:"Chidambaram Temple",img:"chidambaram.jpg"},
+{
+name:"Chidambaram",
+place:"Tamil Nadu",
+started:"Ancient",
+history:"Famous Nataraja temple dedicated to Lord Shiva as the cosmic dancer.",
+travel:"Chidambaram railway station",
+timings:"Check official temple schedule",
+dress:"Traditional clothing",
+darshan:"Check temple information",
+map:"Chidambaram Temple",
+img:"chidambaram.jpg"
+},
 
-{name:"Guruvayur",place:"Kerala",started:"14th Century",history:"Krishna temple.",travel:"Guruvayur rail",timings:"3:00 AM - 9:15 PM",dress:"Dhoti/Saree",darshan:"Free / ₹100",map:"Guruvayur Temple",img:"guruvayur.jpg"},
+{
+name:"Guruvayur",
+place:"Kerala",
+started:"Ancient",
+history:"Famous Krishna temple known as Guruvayur Sri Krishna Temple.",
+travel:"Guruvayur railway station",
+timings:"Check official temple schedule",
+dress:"Follow temple dress rules",
+darshan:"Free and paid options may be available",
+map:"Guruvayur Temple",
+img:"guruvayur.jpg"
+},
 
-{name:"Udupi Krishna",place:"Karnataka",started:"13th Century",history:"Founded by Madhvacharya.",travel:"Udupi rail",timings:"5:00 AM - 9:00 PM",dress:"Traditional",darshan:"Free",map:"Udupi Krishna Temple",img:"udupi-krishna.jpg"},
+{
+name:"Udupi Krishna",
+place:"Karnataka",
+started:"13th Century",
+history:"Famous Krishna temple associated with Madhvacharya.",
+travel:"Udupi railway station",
+timings:"Check official temple schedule",
+dress:"Traditional clothing",
+darshan:"Free",
+map:"Udupi Krishna Temple",
+img:"udupi-krishna.jpg"
+},
 
-{name:"Annavaram",place:"Andhra Pradesh",started:"Ancient",history:"Satyanarayana Swamy.",travel:"Annavaram rail",timings:"4:00 AM - 9:00 PM",dress:"Traditional",darshan:"Free / ₹100",map:"Annavaram Temple",img:"annavaram.jpg"},
+{
+name:"Annavaram",
+place:"Andhra Pradesh",
+started:"Ancient",
+history:"Famous Sri Veera Venkata Satyanarayana Swamy temple.",
+travel:"Annavaram railway station",
+timings:"Check official temple schedule",
+dress:"Traditional clothing",
+darshan:"Free and paid options may be available",
+map:"Annavaram Temple",
+img:"annavaram.jpg"
+},
 
-{name:"Tiruchendur Murugan",place:"Tamil Nadu",started:"Ancient",history:"Murugan seashore temple.",travel:"Tiruchendur rail",timings:"5:00 AM - 9:00 PM",dress:"Traditional",darshan:"Free / ₹50",map:"Tiruchendur Murugan Temple",img:"tiruchendur.jpg"},
+{
+name:"Tiruchendur Murugan",
+place:"Tamil Nadu",
+started:"Ancient",
+history:"Famous seashore temple dedicated to Lord Murugan.",
+travel:"Tiruchendur railway station",
+timings:"Check official temple schedule",
+dress:"Traditional clothing",
+darshan:"Free and paid options may be available",
+map:"Tiruchendur Murugan Temple",
+img:"tiruchendur.jpg"
+},
 
-{name:"Sripuram Golden Temple",place:"Vellore",started:"2007",history:"Golden Mahalakshmi temple.",travel:"Vellore rail",timings:"8:00 AM - 8:00 PM",dress:"Modest wear",darshan:"Free",map:"Sripuram Golden Temple",img:"sripuram.jpg"},
+{
+name:"Sripuram Golden Temple",
+place:"Vellore, Tamil Nadu",
+started:"2007",
+history:"Famous golden temple dedicated to Sri Lakshmi Narayani.",
+travel:"Vellore railway stations",
+timings:"Check official temple schedule",
+dress:"Modest clothing",
+darshan:"Check official temple information",
+map:"Sripuram Golden Temple",
+img:"sripuram.jpg"
+},
 
-{name:"Ayodhya Ram Mandir",place:"Ayodhya",started:"21st Century",history:"Temple dedicated to Lord Rama at his birthplace.",travel:"Ayodhya rail & airport",timings:"6:00 AM - 10:00 PM",dress:"Traditional",darshan:"Free",map:"Ayodhya Ram Mandir",img:"ayodhya.jpg"},
+{
+name:"Ayodhya Ram Mandir",
+place:"Ayodhya, Uttar Pradesh",
+started:"2024",
+history:"Grand temple dedicated to Lord Rama at his birthplace in Ayodhya.",
+travel:"Ayodhya railway station and airport",
+timings:"Check official temple schedule",
+dress:"Modest clothing",
+darshan:"Free",
+map:"Ayodhya Ram Mandir",
+img:"ayodhya.jpg"
+},
 
-{name:"Arunachalam",place:"Tiruvannamalai",started:"Ancient",history:"Jyotirlinga and Pancha Bhoota Agni temple of Lord Shiva.",travel:"Tiruvannamalai rail",timings:"5:30 AM - 9:30 PM",dress:"Traditional",darshan:"Free",map:"Arunachalam Temple Tiruvannamalai",img:"arunachalam.jpg"}
+{
+name:"Arunachalam",
+place:"Tiruvannamalai, Tamil Nadu",
+started:"Ancient",
+history:"Famous Annamalaiyar Temple, associated with the Agni Pancha Bhoota Sthalam.",
+travel:"Tiruvannamalai railway station and road",
+timings:"Check official temple schedule",
+dress:"Traditional clothing",
+darshan:"Free and paid options may be available",
+map:"Arunachalam Temple Tiruvannamalai",
+img:"arunachalam.jpg"
+}
 
 ];
 
@@ -201,57 +588,103 @@ const temples = [
 
 const grid = document.getElementById("templesGrid");
 
-temples.forEach(t => {
+function displayTemples(list) {
 
-  grid.innerHTML += `
-    <div class="temple-card" data-name="${t.name.toLowerCase()}">
+  grid.innerHTML = "";
 
-      <img
-        src="./images/${t.img}"
-        class="temple-img"
-        alt="${t.name}">
+  list.forEach(t => {
 
-      <h2>${t.name}</h2>
+    const card = document.createElement("article");
+    card.className = "temple-card";
 
-      <p><b>Place:</b> ${t.place}</p>
-      <p><b>Started:</b> ${t.started}</p>
-      <p><b>History:</b> ${t.history}</p>
-      <p><b>Travel:</b> ${t.travel}</p>
-      <p><b>Timings:</b> ${t.timings}</p>
-      <p><b>Dress Code:</b> ${t.dress}</p>
-      <p><b>Darshan Ticket:</b> ${t.darshan}</p>
+    const img = document.createElement("img");
+    img.src = "./images/" + t.img;
+    img.alt = t.name + " temple";
+    img.className = "temple-img";
+    img.loading = "lazy";
 
-      <button onclick="showMap('${t.map}')">
-        View on Map
-      </button>
+    const heading = document.createElement("h2");
+    heading.textContent = t.name;
 
-      <button onclick="window.open('https://www.google.com/search?q=${encodeURIComponent(t.name)}','_blank')">
-        More Information
-      </button>
+    card.appendChild(img);
+    card.appendChild(heading);
 
-    </div>
-  `;
+    const details = [
+      ["Place", t.place],
+      ["Established", t.started],
+      ["History", t.history],
+      ["Travel", t.travel],
+      ["Timings", t.timings],
+      ["Dress Code", t.dress],
+      ["Darshan Ticket", t.darshan]
+    ];
 
-});
+    details.forEach(([label, value]) => {
+      const p = document.createElement("p");
+      const b = document.createElement("b");
 
-/* SEARCH TEMPLES */
+      b.textContent = label + ": ";
+      p.appendChild(b);
+      p.appendChild(document.createTextNode(value));
 
-function searchTemple(){
+      card.appendChild(p);
+    });
 
-  const val = document
-    .getElementById("searchInput")
-    .value.toLowerCase();
+    const mapButton = document.createElement("button");
+    mapButton.textContent = "View on Map";
+    mapButton.type = "button";
+    mapButton.addEventListener("click", () => showMap(t.map));
 
-  document.querySelectorAll(".temple-card").forEach(card => {
+    const infoButton = document.createElement("button");
+    infoButton.textContent = "More Information";
+    infoButton.type = "button";
+    infoButton.addEventListener("click", () => {
+      window.open(
+        "https://www.google.com/search?q=" +
+        encodeURIComponent(t.name + " temple official website"),
+        "_blank",
+        "noopener,noreferrer"
+      );
+    });
 
-    card.style.display =
-      card.dataset.name.includes(val) ? "block" : "none";
+    card.appendChild(mapButton);
+    card.appendChild(infoButton);
+
+    grid.appendChild(card);
 
   });
 
 }
 
+/* SEARCH TEMPLES */
+
+function searchTemple() {
+
+  const val = document
+    .getElementById("searchInput")
+    .value
+    .trim()
+    .toLowerCase();
+
+  const filtered = temples.filter(t =>
+    (t.name + " " + t.place + " " + t.history)
+      .toLowerCase()
+      .includes(val)
+  );
+
+  displayTemples(filtered);
+
+  document.getElementById("noResults").style.display =
+    filtered.length === 0 ? "block" : "none";
+
+}
+
+/* INITIAL DISPLAY */
+
+displayTemples(temples);
+
 </script>
 
 </body>
 </html>
+
